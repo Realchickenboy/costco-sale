@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27 08:54 KST",
+ "updated": "2026-11-30 09:42 KST",
  "count": 46,
  "dropped_expired": 1,
  "period": [
@@ -18,7 +18,7 @@
   {
    "code": "640115",
    "name": "로메인하트(4-6입) 원산지:국내산",
-   "category": "기타",
+   "category": "정육·수산·신선",
    "regular_price": 11490,
    "discount": 2500,
    "sale_price": 8990,
@@ -38,7 +38,7 @@
   {
    "code": "693914",
    "name": "TEAZEN 레몬콤부차 5G X 70",
-   "category": "정육·수산·신선",
+   "category": "음료·커피",
    "regular_price": 17990,
    "discount": 2000,
    "sale_price": 15990,
@@ -245,7 +245,7 @@
   {
    "code": "679324",
    "name": "까시제로 델 디아블로 샤도네이 750ML",
-   "category": "기타",
+   "category": "음료·커피",
    "regular_price": 11490,
    "discount": 2500,
    "sale_price": 8990,
@@ -265,7 +265,7 @@
   {
    "code": "650725",
    "name": "CJ BYO 생유산균 프리미엄 100CP",
-   "category": "기타",
+   "category": "뷰티·건강",
    "regular_price": 44990,
    "discount": 9000,
    "sale_price": 35990,
@@ -286,7 +286,7 @@
   {
    "code": "654126",
    "name": "OUTDOOR PRODUCTS 키즈 상하의 세트 130,145,155,165 SIZE",
-   "category": "기타",
+   "category": "의류·잡화",
    "regular_price": 38990,
    "discount": 8000,
    "sale_price": 30990,
@@ -369,7 +369,7 @@
   {
    "code": "574962",
    "name": "LISTERINE 리스테린 구강청결제 쿨민트 1.5L X 2",
-   "category": "기타",
+   "category": "생활·세제",
    "regular_price": 19990,
    "discount": 4500,
    "sale_price": 15490,
@@ -390,7 +390,7 @@
   {
    "code": "649540",
    "name": "CJ 웰케어 전립소+옥타코사놀 800MG X 90캡슐",
-   "category": "기타",
+   "category": "뷰티·건강",
    "regular_price": 32990,
    "discount": 7000,
    "sale_price": 25990,
@@ -411,7 +411,7 @@
   {
    "code": "686070",
    "name": "CJ 아이시안 루테인지아잔틴 120캡슐",
-   "category": "기타",
+   "category": "뷰티·건강",
    "regular_price": 29990,
    "discount": 6000,
    "sale_price": 23990,
@@ -515,7 +515,7 @@
   {
    "code": "681889",
    "name": "HEINZ 토마토케찹 1.35KG X 2",
-   "category": "정육·수산·신선",
+   "category": "가공·간편식",
    "regular_price": 12490,
    "discount": 2500,
    "sale_price": 9990,
@@ -535,7 +535,7 @@
   {
    "code": "689435",
    "name": "쿠진아트 에어프라이어 오븐 17L",
-   "category": "기타",
+   "category": "가전·침구",
    "regular_price": 159990,
    "discount": 32000,
    "sale_price": 127990,
@@ -576,7 +576,7 @@
   {
    "code": "685320",
    "name": "JUNGSAEMMOOL 정샘물 스킨 누더 쿠션 14G + 리필 14G",
-   "category": "주방·수납·가구",
+   "category": "뷰티·건강",
    "regular_price": 36990,
    "discount": 7500,
    "sale_price": null,
@@ -677,7 +677,7 @@
   {
    "code": "693675",
    "name": "SENKA 센카 퍼펙트 휩 클렌저 120G X 3 + 50G",
-   "category": "기타",
+   "category": "뷰티·건강",
    "regular_price": 19490,
    "discount": 4000,
    "sale_price": 15490,
@@ -760,7 +760,7 @@
   {
    "code": "683011",
    "name": "후르츠 거셔스 트로피칼 펀치 1,000G / 40G X 25",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 10990,
    "discount": 4000,
    "sale_price": 6990,
@@ -781,7 +781,7 @@
   {
    "code": "683013",
    "name": "MAMA'S CHOICE 후라이드 쥐포튀김 300G",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 14990,
    "discount": 3000,
    "sale_price": 11990,
@@ -801,7 +801,7 @@
   {
    "code": "697472",
    "name": "캐나다산 햄프씨드 1.6KG",
-   "category": "정육·수산·신선",
+   "category": "가공·간편식",
    "regular_price": 16990,
    "discount": 3500,
    "sale_price": 13490,
@@ -822,7 +822,7 @@
   {
    "code": "639971",
    "name": "해찬들 구수한가정식집된장 3.15KG",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 12990,
    "discount": 2700,
    "sale_price": 10290,
@@ -863,7 +863,7 @@
   {
    "code": "716654",
    "name": "PUMA 성인 운동화 MAXSTRIDE RUNNING 230 - 260MM",
-   "category": "기타",
+   "category": "의류·잡화",
    "regular_price": 41990,
    "discount": 8500,
    "sale_price": 33490,
@@ -947,7 +947,7 @@
   {
    "code": "697568",
    "name": "BALANCE GROW 청귤캐모마일티 230ML X 10",
-   "category": "기타",
+   "category": "음료·커피",
    "regular_price": 8990,
    "discount": 1800,
    "sale_price": 7190,

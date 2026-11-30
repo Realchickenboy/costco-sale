@@ -27,7 +27,7 @@ TIP={"치즈":"벽돌 모짜렐라는 샌드위치용 슬라이스·간식용 �
 "라면":None,"핫도그":"번·소시지 소분 이야기 (댓글)","밀폐용기":None,
 "초콜릿":"초콜릿 케이크는 데워 먹으면 퐁당오쇼콜라 같다는 댓글 (댓글)"}
 # 현재 매장 할인 중인 같은 종류 상품 (영상 가격표 상품번호)
-MATCH={"세제":["523034","663585","607206","680688"],"닭가슴살":["655475"]}
+MATCH={"세제":["692198"],"냉동 만두":["625256"],"올리브오일":["687042"]}  # 2026-11-30 Zlx_jcDF_Nw 기준
 def origin(code):
     try: d=json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.costco.co.kr/rest/v2/korea/products/{code}?fields=FULL&lang=ko",headers={"User-Agent":"Mozilla/5.0"}),timeout=30))
     except Exception: return "미확인",None
