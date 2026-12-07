@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 08:50 KST",
+ "updated": "2026-12-07 09:37 KST",
  "count": 53,
  "dropped_expired": 1,
  "period": [
@@ -18,7 +18,7 @@
   {
    "code": "55652",
    "name": "FRATELLI BERETTA 롤앤고 85GX6 원산지 미국",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 19990,
    "discount": 4000,
    "sale_price": 15990,
@@ -38,7 +38,7 @@
   {
    "code": "630901",
    "name": "MANNA MALL 국산 볶음 땅콩 1KG",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 32990,
    "discount": 5000,
    "sale_price": 27990,
@@ -121,7 +121,7 @@
   {
    "code": "693987",
    "name": "NEPA KIDS 다운 재킷 130 - 160 ASIAN SIZE",
-   "category": "기타",
+   "category": "의류·잡화",
    "regular_price": 89990,
    "discount": 18000,
    "sale_price": 71990,
@@ -163,7 +163,7 @@
   {
    "code": "689481",
    "name": "ORGANIC VALLEY 기버터 368G",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 24990,
    "discount": 4000,
    "sale_price": 20990,
@@ -204,7 +204,7 @@
   {
    "code": "667540",
    "name": "소스락 한우 사골육수 3G X 80",
-   "category": "정육·수산·신선",
+   "category": "가공·간편식",
    "regular_price": 14490,
    "discount": 2900,
    "sale_price": 11590,
@@ -246,7 +246,7 @@
   {
    "code": "1034694",
    "name": "STAUB 스타우브 샬로우 꼬꼬떼 26CM, 프랑스산",
-   "category": "기타",
+   "category": "주방·수납·가구",
    "regular_price": 278990,
    "discount": 54000,
    "sale_price": 224990,
@@ -287,7 +287,7 @@
   {
    "code": "691916",
    "name": "MOOAS 무아스 스마트센서플라즈마 헤어 드라이어",
-   "category": "기타",
+   "category": "가전·침구",
    "regular_price": 89900,
    "discount": 18000,
    "sale_price": 71900,
@@ -308,7 +308,7 @@
   {
    "code": "1111021",
    "name": "COTTON CLUB 면80수 탱크3매 95 - 105 ASIAN SIZE",
-   "category": "기타",
+   "category": "의류·잡화",
    "regular_price": 18990,
    "discount": 4000,
    "sale_price": 14990,
@@ -348,7 +348,7 @@
   {
    "code": "616077",
    "name": "리챔 오리지널 2.22KG",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 24990,
    "discount": 3000,
    "sale_price": 21990,
@@ -513,7 +513,7 @@
   {
    "code": "616062",
    "name": "삼립 궁중 꿀약과 1.5KG",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 11990,
    "discount": 2000,
    "sale_price": 9990,
@@ -555,7 +555,7 @@
   {
    "code": "663582",
    "name": "MAMA'S CHOICE 티각태각 야채부각 450G",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 13990,
    "discount": 2800,
    "sale_price": 11190,
@@ -576,7 +576,7 @@
   {
    "code": "590011",
    "name": "SPAM 스팸 클래식 340G X 6",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 29990,
    "discount": 4000,
    "sale_price": 25990,
@@ -597,7 +597,7 @@
   {
    "code": "705148",
    "name": "SWEETORY 스탬프 캔디 1,216G / 80봉",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 13490,
    "discount": 2500,
    "sale_price": 10990,
@@ -660,7 +660,7 @@
   {
    "code": "650793",
    "name": "SKITTLES 스키틀즈 믹스팩 900G",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 14490,
    "discount": 3000,
    "sale_price": 11490,
@@ -681,7 +681,7 @@
   {
    "code": "693850",
    "name": "안국건강 눈피로엔아스타잔틴 4G X 60개",
-   "category": "기타",
+   "category": "뷰티·건강",
    "regular_price": 23990,
    "discount": 5000,
    "sale_price": 18990,
@@ -702,7 +702,7 @@
   {
    "code": "666070",
    "name": "해찬들 고기전용쌈장 1KG X 2",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 13990,
    "discount": 2800,
    "sale_price": 11190,
@@ -785,7 +785,7 @@
   {
    "code": "692372",
    "name": "펩시제로슈가 제로카페인 355ML X 24캔",
-   "category": "기타",
+   "category": "음료·커피",
    "regular_price": 16490,
    "discount": 3500,
    "sale_price": 12990,
@@ -805,7 +805,7 @@
   {
    "code": "631244",
    "name": "트레비 탄산수 레몬향 300ML X 30팩",
-   "category": "정육·수산·신선",
+   "category": "음료·커피",
    "regular_price": 12990,
    "discount": 3000,
    "sale_price": 9990,
@@ -847,7 +847,7 @@
   {
    "code": "650473",
    "name": "SWEET SPACE 크리스마스 선물세트 965.9G",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 19990,
    "discount": 3000,
    "sale_price": 16990,
@@ -888,7 +888,7 @@
   {
    "code": "616975",
    "name": "코카콜라 350ML X 24캔",
-   "category": "기타",
+   "category": "음료·커피",
    "regular_price": 25790,
    "discount": 5300,
    "sale_price": 20490,
@@ -928,7 +928,7 @@
   {
    "code": "668040",
    "name": "WHITE 화이트 입는 오버나이트 30개",
-   "category": "기타",
+   "category": "생활·세제",
    "regular_price": 24990,
    "discount": 5000,
    "sale_price": 19990,
@@ -990,7 +990,7 @@
   {
    "code": "699778",
    "name": "코데즈 컴바인 성인보온내의세트 95-110 ASIAN SIZE",
-   "category": "기타",
+   "category": "의류·잡화",
    "regular_price": 21990,
    "discount": 5000,
    "sale_price": 16990,
@@ -1011,7 +1011,7 @@
   {
    "code": "649006",
    "name": "SEAGATE 씨게이트 외장하드 2TB EXPANSION",
-   "category": "기타",
+   "category": "가전·침구",
    "regular_price": 199900,
    "discount": 20000,
    "sale_price": 179900,
@@ -1032,7 +1032,7 @@
   {
    "code": "601989",
    "name": "YANTAIGUNIANG 연태고량주 250ML X 2병",
-   "category": "기타",
+   "category": "음료·커피",
    "regular_price": 14990,
    "discount": 2500,
    "sale_price": 12490,
@@ -1052,7 +1052,7 @@
   {
    "code": "624934",
    "name": "미이랑 국내산 찰흑미 5KG",
-   "category": "기타",
+   "category": "가공·간편식",
    "regular_price": 16990,
    "discount": 2000,
    "sale_price": 14990,
@@ -1073,7 +1073,7 @@
   {
    "code": "696032",
    "name": "LOCK&LOCK 락앤락 트라이탄 밀폐용기 16P (뚜껑포함)",
-   "category": "기타",
+   "category": "주방·수납·가구",
    "regular_price": 33990,
    "discount": 7000,
    "sale_price": 26990,
