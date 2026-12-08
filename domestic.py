@@ -22,7 +22,7 @@ def origin_c(code):
 P=os.path.join(H,"store_data.json"); S=json.load(open(P,encoding="utf-8")); n=0
 for i in S["items"]:
     o=ev=None
-    if re.search(r"원산지\s*:\s*국내산|\(국내산\)",i["name"]): o,ev="국산·국내생산","매장 가격표 표기: 원산지 국내산"
+    if re.search(r"원산지\s*:?\s*국내산|\(국내산\)",i["name"]): o,ev="국산·국내생산","매장 가격표 표기: 원산지 국내산"
     elif re.search(r"(?<![가-힣])국산(?!차)",i["name"]): o,ev="국산·국내생산","매장 가격표 상품명에 '국산' 표기"
     elif i["code"]: o,ev=origin_c(i["code"])
     i["origin"]=o; i["origin_ev"]=ev; n+=o=="국산·국내생산"
