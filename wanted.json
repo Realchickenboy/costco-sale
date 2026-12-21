@@ -357,20 +357,41 @@
    "comment_count": null,
    "fetched": 0,
    "error": "from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+  },
+  {
+   "at": "2026-12-21 09:29 KST",
+   "video": "7YdNRgwVGXw",
+   "comment_count": 0,
+   "fetched": 0,
+   "error": null
+  },
+  {
+   "at": "2026-12-21 09:38 KST",
+   "video": "7YdNRgwVGXw",
+   "comment_count": 0,
+   "fetched": 0,
+   "error": null
   }
  ],
  "items": {},
  "popular": {
-  "updated": "2026-12-15 09:10 KST",
-  "videos": 297,
-  "recent_videos": 297,
-  "comments": 4893,
+  "updated": "2026-12-21 09:38 KST",
+  "videos": 340,
+  "recent_videos": 340,
+  "comments": 5502,
   "video_list": [
    {
     "id": "3jkk1eQY1WE",
     "title": "(ENG) 기다려! 나 지금 과소비하러 가고 있어! 코스트코 장보기, 찐구매템 추천🛒 | 할명수 ep.303",
     "views": 2539191,
     "date": "20261023",
+    "comments": 60
+   },
+   {
+    "id": "cEJVQONOSFE",
+    "title": "친구랑 코스트코 본전 뽑는 법 (부채살, 다짐육, 꽃갈비살, N번째 재구매템)",
+    "views": 1302233,
+    "date": "20260828",
     "comments": 60
    },
    {
@@ -577,6 +598,13 @@
     "comments": 34
    },
    {
+    "id": "eerT8kCutWc",
+    "title": "코스트코 1년을 기다렸다!! 2주 뒤면 못 사요!! 살 거 정말 많은 할인과 신상 쏟아지니 꼭 보고 가세요~",
+    "views": 145825,
+    "date": "20261208",
+    "comments": 16
+   },
+   {
     "id": "ParPUHCyiQs",
     "title": "안 사면 후회하는 코스트코 추천템 20가지 🛒 -12kg 다이어터의 소분 & 활용법 ✨",
     "views": 145553,
@@ -596,6 +624,13 @@
     "views": 144592,
     "date": "20260628",
     "comments": 60
+   },
+   {
+    "id": "MJ-DTg-rXvw",
+    "title": "코스트코 난리난 신상 추천템 6가지🔥 지금 먹기 딱 좋은 매생이 칼국수부터 붕어빵 그리고 화제의 일본여행 건강관리템까지! 이번 주 솔직리뷰🛒 #코스트코",
+    "views": 139176,
+    "date": "20261210",
+    "comments": 12
    },
    {
     "id": "2uTCS7zk3kc",
@@ -631,6 +666,13 @@
     "views": 130625,
     "date": "20261106",
     "comments": 60
+   },
+   {
+    "id": "ZS0_cSaSdRg",
+    "title": "코스트코 2026년 최고의 제품들 BEST 20🏆 이번년도를 들었다 놓았던 최고의 엑기스 제품들 정리해보았습니다! 코스트코 멤버들 필수시청 바이블🙌🏻",
+    "views": 129892,
+    "date": "20261217",
+    "comments": 30
    },
    {
     "id": "MfjvY1aQDLY",
@@ -729,6 +771,20 @@
     "views": 98504,
     "date": "20261016",
     "comments": 60
+   },
+   {
+    "id": "_v25BeqvT3c",
+    "title": "🌈코스트코 곳곳에 숨은 놓치면 안되는 할인! 품절 전에 다녀오세요!!! 여긴벌써 크리스마스 겨울 정리 중",
+    "views": 98397,
+    "date": "20261208",
+    "comments": 60
+   },
+   {
+    "id": "msi_sszw9Hg",
+    "title": "🌈코스트코 연말을 즐기자! 코코덕의 남다른 할인&신상 브리핑! 자자자 일단 보고가야 놓치지 않습니다~",
+    "views": 97853,
+    "date": "20261215",
+    "comments": 42
    },
    {
     "id": "R2NtjMobYE4",
@@ -843,6 +899,13 @@
     "comments": 22
    },
    {
+    "id": "SxEJQhfell0",
+    "title": "코스트코에서 12월에 꼭 사야하는 7가지 신상🙋🏻홈파티 추천템",
+    "views": 81390,
+    "date": "20261210",
+    "comments": 18
+   },
+   {
     "id": "6kY_y5AHPxs",
     "title": "[코스트코 신상&세일] 11/26(목)🤗뽀로로 비타민, 우유크림 롤케익, 양티본, 라비올리, 헤이즐넛 스프레드 등",
     "views": 80263,
@@ -855,6 +918,13 @@
     "views": 80231,
     "date": "20261013",
     "comments": 30
+   },
+   {
+    "id": "zmPtAV3yJy4",
+    "title": "[코스트코 세일정보] 12/7(월)😎매직랩, 보태니컬 비누, 양갈비, 후레쉬 모짜렐라, 커클랜드 바 등",
+    "views": 80179,
+    "date": "20261207",
+    "comments": 13
    },
    {
     "id": "kqoc1R1RRs0",
@@ -878,6 +948,13 @@
     "comments": 4
    },
    {
+    "id": "SLllJVcQvzo",
+    "title": "코스트코 이런 대박템이 나오다니!! 반짝 나왔다 사라지는 예쁘고 맛난 할인과 신상 넘쳐나니 꼭 보고 가세요~",
+    "views": 77804,
+    "date": "20261215",
+    "comments": 16
+   },
+   {
     "id": "apjl4XcTEwc",
     "title": "관심 없으면 세일하는 줄도 모르고 지나칩니다. 지금 조용히 폭풍 할인 중인 코스트코 추천템 10가지",
     "views": 75784,
@@ -890,6 +967,13 @@
     "views": 74894,
     "date": "20261116",
     "comments": 29
+   },
+   {
+    "id": "tGWefs8JLDA",
+    "title": "🌈코스트코 이번 주말 아주 알차서-가야될 이유가 생겨버린........ 할인&신상 브리핑-  휴무없는 주말! 눈치싸움이 시작된다! (일단 전....비밀)",
+    "views": 74012,
+    "date": "20261218",
+    "comments": 20
    },
    {
     "id": "SIy0MUlCO40",
@@ -920,6 +1004,13 @@
     "comments": 60
    },
    {
+    "id": "H0vdvwHg2ts",
+    "title": "[코스트코 세일정보] 12/14(월)😎진공포장기, 독도토너, 마다마 올리브, 뒷다리살, 아보카도오일 등",
+    "views": 71471,
+    "date": "20261214",
+    "comments": 20
+   },
+   {
     "id": "vNYa9NIKBGw",
     "title": "코스트코 18년차 고인물의 찐 추천템과 신상품 몰아보기",
     "views": 70548,
@@ -939,6 +1030,13 @@
     "views": 70365,
     "date": "20261016",
     "comments": 31
+   },
+   {
+    "id": "Q-A5q_nyRqs",
+    "title": "코스트코 추천템 쇼핑하는 40대 전업주부 절약브이로그 | 집밥 소박한 일상 살림 | 미니멀라이프 하고 싶은 | 코스트코 신상 할인 추천",
+    "views": 70328,
+    "date": "20261130",
+    "comments": 9
    },
    {
     "id": "BrI58TOpdXw",
@@ -1004,6 +1102,13 @@
     "comments": 26
    },
    {
+    "id": "EvgJsBkCePU",
+    "title": "무조건 맛있음 💯 코스트코 홈파티 강추템.zip 🎄 고기, 치즈, 과일, 선물, 안주",
+    "views": 66569,
+    "date": "20261220",
+    "comments": 60
+   },
+   {
     "id": "jc_WatCUPJ8",
     "title": "코스트코 11월 정기 세일에만 할인하는 것! 🛒 이거 사려고 기다렸어요｜이번 달 쟁일템",
     "views": 65544,
@@ -1023,6 +1128,20 @@
     "views": 64909,
     "date": "20260922",
     "comments": 40
+   },
+   {
+    "id": "6KkmvYw2H98",
+    "title": "[코스트코] 구독자께서 추천해주신 상품 14가지",
+    "views": 64687,
+    "date": "20260814",
+    "comments": 33
+   },
+   {
+    "id": "nAglQgV18Fw",
+    "title": "2027년 확대 목표로 소량만 테스트 중이라는 직수입 코스트코 추천템 10가지",
+    "views": 63842,
+    "date": "20261214",
+    "comments": 6
    },
    {
     "id": "HUfp6RgcfPc",
@@ -1088,11 +1207,25 @@
     "comments": 0
    },
    {
+    "id": "8mV_pAzn11Y",
+    "title": "코스트코 이건 예상 못했다.!! 이 제품 올해 첫 할인!! 평소엔 절대 안하던 세일과 연말 핫한 신상!! 놓치면 손해!",
+    "views": 59207,
+    "date": "20261216",
+    "comments": 9
+   },
+   {
     "id": "lM302px1vCY",
     "title": "타사 블랙프라이데이는 쪽도 못 선다는 '진짜 블프' 코스트코 추천템 10가지",
     "views": 59089,
     "date": "20261123",
     "comments": 2
+   },
+   {
+    "id": "Gx72ziNznZM",
+    "title": "[코스트코 신상&세일] 12/17(목)🤗커클랜드 키친타월, 토시살, 과메기, 크림치즈 등! 세일 잔뜩",
+    "views": 58923,
+    "date": "20261217",
+    "comments": 23
    },
    {
     "id": "Vvug01JVx9Q",
@@ -1163,6 +1296,13 @@
     "views": 52552,
     "date": "20261001",
     "comments": 1
+   },
+   {
+    "id": "rIOScxObdOs",
+    "title": "코스트코 쇼핑 추천하는 40대 전업주부 절약브이로그 | 집밥 소박한 일상 살림 | 미니멀라이프 하고 싶은 | 코스트코 신상 할인 추천템",
+    "views": 52315,
+    "date": "20261210",
+    "comments": 12
    },
    {
     "id": "iR4Hh8NS4zU",
@@ -1312,6 +1452,13 @@
     "comments": 17
    },
    {
+    "id": "-6BnVS6Vys0",
+    "title": "Costco 코스트코🛒 이렇게 좋았던 12월 세일 이번주에 다 끝납니다! 할인 끝나기 전에 꼭 살 것 🛒",
+    "views": 37821,
+    "date": "20261218",
+    "comments": 28
+   },
+   {
     "id": "kcBdyR8lmD8",
     "title": "대형 세일 행사인줄 알았습니다. 이번 주말 역대급 대기 만들었다는 코스트코 추천템 10가지",
     "views": 37477,
@@ -1354,10 +1501,24 @@
     "comments": 3
    },
    {
+    "id": "4lzNNEuWyAg",
+    "title": "🌸코스트코 연말신상풀코스🔥연말 신상 풀라인업❄️겨울한정판 등장✨겨울시즌 레어템🌸 #코스트코 #코스트코할인 #코스트코추천 #costco #costcofinds",
+    "views": 35306,
+    "date": "20261219",
+    "comments": 2
+   },
+   {
     "id": "XIW6SNZIcRM",
     "title": "주부 넷이서 135만원어치 코스트코 장보기, 알짜배기 살림장만부터 먹거리까지",
     "views": 35270,
     "date": "20261116",
+    "comments": 4
+   },
+   {
+    "id": "P8Au3A2_an0",
+    "title": "코스트코 드디어 올것이 왔다.!!! 난리난 신상과 엄청나게 쏟아지는 할인!! 늦으면 없어요!!",
+    "views": 34811,
+    "date": "20261208",
     "comments": 4
    },
    {
@@ -1373,6 +1534,20 @@
     "views": 34146,
     "date": "20261011",
     "comments": 1
+   },
+   {
+    "id": "WFBAP0TaXEw",
+    "title": "미리보는 코스트코 할인정보[12월21일 월요일]",
+    "views": 33976,
+    "date": "20261219",
+    "comments": 1
+   },
+   {
+    "id": "aHvPyz1UAOk",
+    "title": "코스트코 12월 셋째 주 할인상품 총정리｜이번 주 장보기 뭐가 좋을까? (2026년 12월)",
+    "views": 33314,
+    "date": "20261214",
+    "comments": 9
    },
    {
     "id": "lzMVqwqbQGk",
@@ -1394,6 +1569,13 @@
     "views": 32348,
     "date": "20261123",
     "comments": 8
+   },
+   {
+    "id": "qFfGGS9ih3k",
+    "title": "🌸코스트코 신상역대급폭주🛒또역대급을 찍었네🔥신상 끝판왕👑장보기전 긴급체크🚨 #코스트코 #코스트코할인 #코스트코에서꼭사야할것 #코스트코추천 #costco #costcofinds",
+    "views": 32160,
+    "date": "20261212",
+    "comments": 4
    },
    {
     "id": "aQFb5ORlQrA",
@@ -1466,6 +1648,13 @@
     "comments": 1
    },
    {
+    "id": "1-avXe-p46c",
+    "title": "코스트코 차주 할인 12월 21일~ ｜크리스마스 주간, 뭘 담으면 좋을까?",
+    "views": 29257,
+    "date": "20261218",
+    "comments": 6
+   },
+   {
     "id": "4lyItTBFw0k",
     "title": "미리보는 코스트코 할인정보[12월14일 월요일]",
     "views": 29099,
@@ -1485,6 +1674,13 @@
     "views": 28222,
     "date": "20261015",
     "comments": 17
+   },
+   {
+    "id": "cXB4vpf2zmM",
+    "title": "코스트코 주말 할인폭주중..!!! 연말 쏟아지는 할인과 핫한 신상! 꼭 보고 가세요~",
+    "views": 27811,
+    "date": "20261218",
+    "comments": 1
    },
    {
     "id": "R59L5G7msyY",
@@ -1569,6 +1765,13 @@
     "views": 23733,
     "date": "20261017",
     "comments": 3
+   },
+   {
+    "id": "beqNDcCKn5Q",
+    "title": "요즘 알려진 뒤부터 구하기 더 힘들어졌습니다. 지금까지 모르고 지나친 숨겨진 '무첨가' 코스트코 추천템 10가지",
+    "views": 23645,
+    "date": "20261220",
+    "comments": 1
    },
    {
     "id": "qmAKrPETgrQ",
@@ -1683,6 +1886,13 @@
     "comments": 7
    },
    {
+    "id": "C1sGycCL2XY",
+    "title": "일주일에 한번 코스트코 가는 사람 | 같이 장보기 | 12월 코스트코 할인템 | 코스트코 신상 먹어보기",
+    "views": 18831,
+    "date": "20261215",
+    "comments": 0
+   },
+   {
     "id": "JFh9OXu81gc",
     "title": "코스트코❤️‍ 신상템 재구매템 추천템🔥 장보고 밥해먹기🍚 한판 탕수육, 아롱사태찜, 오징어볶음, 치킨살사랩, 마이노멀 두부면 요리🍜",
     "views": 18633,
@@ -1695,6 +1905,13 @@
     "views": 18400,
     "date": "20261102",
     "comments": 24
+   },
+   {
+    "id": "HgXSbhQbI7Q",
+    "title": "코스트코 차주할인 미리보기 12월14일 ~｜다이슨부터 겨울 필수템까지, 미리 보고 장보세요!",
+    "views": 18302,
+    "date": "20261211",
+    "comments": 5
    },
    {
     "id": "w430ZXcaPj4",
@@ -1774,6 +1991,13 @@
     "comments": 10
    },
    {
+    "id": "7iebA9E3y0Q",
+    "title": "코스트코 인기템 추천하는 40대 전업주부 절약브이로그 | 집밥 소박한 일상 살림 장보기 | 코스트코 신상 할인 추천템",
+    "views": 15932,
+    "date": "20261220",
+    "comments": 5
+   },
+   {
     "id": "-GfFxBJ0S2s",
     "title": "코스트코 단골이지만 이 8가지는 안 삽니다｜재구매 안 하는 이유(미국)",
     "views": 15697,
@@ -1830,6 +2054,13 @@
     "comments": 0
    },
    {
+    "id": "L5_2cHhJ_Rg",
+    "title": "코스트코 12월 21일 할인 예고 🎅 담주 산타 왔네~ | 298품목 가격·구성·용도 한눈에",
+    "views": 14726,
+    "date": "20261218",
+    "comments": 3
+   },
+   {
     "id": "ObtjCNSY3hM",
     "title": "신상 추천템🔥 코스트코 신상템 먹어봤어요❤️ 오아시스마켓 대존맛 추천템(중국산 X), 버터링쿠키 에쉬레버터 내돈내산 리뷰🍪",
     "views": 14680,
@@ -1842,6 +2073,20 @@
     "views": 14572,
     "date": "20260720",
     "comments": 4
+   },
+   {
+    "id": "QjMlvDJ7NVM",
+    "title": "[코스트코 세일+신상] 12/10(목)~ 문어해물탕, 양갈비, 닭봉, 포크립, 관자, 사과, 찰흑미, 밀감, 체리, 아보카도, 화이트발사믹, 트러플소금, 체다치즈",
+    "views": 13434,
+    "date": "20261210",
+    "comments": 4
+   },
+   {
+    "id": "bTwCw_Gk3H0",
+    "title": "[코스트코 할인정보 12월14일]✔️신상,재입고도 확인하세요! costco",
+    "views": 13375,
+    "date": "20261214",
+    "comments": 2
    },
    {
     "id": "1zgmhVlfksc",
@@ -2047,11 +2292,25 @@
     "comments": 2
    },
    {
+    "id": "elzm94MaVYA",
+    "title": "(구독자이벤트🎁)코스트코 할인정보[12월15일 화요일] 전기요 히터 무선청소기 애견사료 변기세정볼 공기탈취제 치약 쌍화차 주스 두유 대봉감 체리 치킨 치즈 만두 요거트 호빵 쿠키",
+    "views": 9251,
+    "date": "20261215",
+    "comments": 60
+   },
+   {
     "id": "TdMjeAdiRQg",
     "title": "[코스트코 할인정보 11월30일]✔️신상,재입고도 확인하세요! costco",
     "views": 9090,
     "date": "20261201",
     "comments": 3
+   },
+   {
+    "id": "FjGlqaEBey8",
+    "title": "구매 제한 생기자 미리 카트로 자리 맡는 사람도 나오네요. 연말 땡처리 중인 코스트코 세일 추천템 10가지",
+    "views": 9041,
+    "date": "20261220",
+    "comments": 2
    },
    {
     "id": "DaannSQmI_s",
@@ -2066,6 +2325,20 @@
     "views": 8506,
     "date": "20261117",
     "comments": 4
+   },
+   {
+    "id": "F9OcOfZaXLk",
+    "title": "코스트코 12월 3주차, 놓치면 아쉬운 추천 할인템 37가지! (카테고리별 핵심 리뷰 & 꿀팁)",
+    "views": 8324,
+    "date": "20261216",
+    "comments": 1
+   },
+   {
+    "id": "qQAZMzUQcGM",
+    "title": "[코스트코 세일 미리보기] 12/21(월)~ 생물 가리비, 우유 찰볼, 오돌뼈볶음, LG 냉장고, 세탁기, 무선 청소기, 해물 짬뽕 수제비, 일리윤 가려움 크림, 올리브오일",
+    "views": 8072,
+    "date": "20261219",
+    "comments": 0
    },
    {
     "id": "V_BOIcG5vA8",
@@ -2243,6 +2516,13 @@
     "comments": 2
    },
    {
+    "id": "Ei3xR4G978E",
+    "title": "코스트코 할인상품 세일 신상품 추천템 꼭사야할것🚗2026년 12월 14일 주간 고척점 :깐깐크리틱🛒",
+    "views": 4904,
+    "date": "20261214",
+    "comments": 6
+   },
+   {
     "id": "GKbfsgxwjZU",
     "title": "코스트코 할인상품 세일 신상품 추천템 꼭사야할것🚗2026년 12월 7일 주간 고척점 :깐깐크리틱🛒",
     "views": 4848,
@@ -2255,6 +2535,13 @@
     "views": 4818,
     "date": "20261119",
     "comments": 0
+   },
+   {
+    "id": "b_pKwuyGExQ",
+    "title": "코스트코 미리미리 살펴보는 세일품목 정보 // 12월 21일(월)~",
+    "views": 4806,
+    "date": "20261220",
+    "comments": 4
    },
    {
     "id": "ZtIOLiwIYRQ",
@@ -2306,6 +2593,13 @@
     "comments": 3
    },
    {
+    "id": "wbw-0MmXM8s",
+    "title": "주말 코스트코 장보기 전 필수 시청! 금토일 긴급 할인 & 신상품 총정리",
+    "views": 3689,
+    "date": "20261218",
+    "comments": 1
+   },
+   {
     "id": "UN9U42Y8rh8",
     "title": "[코스트코]11월 2주차 할인템, 이거 모르고 가면 손해예요 (신상 포함 총정리)",
     "views": 3545,
@@ -2334,11 +2628,25 @@
     "comments": 0
    },
    {
+    "id": "SoUq-8DZP3c",
+    "title": "금요일~주말까지 코스트코 12월 2주차 할인 총정리! 신상부터 신규할인품 3개월 최저가 분석",
+    "views": 2994,
+    "date": "20261211",
+    "comments": 1
+   },
+   {
     "id": "MquagOmD5ug",
     "title": "✔️코스트코 인기템, 컬리에도 있네?! 🛒소용량으로 즐기는 재구매 꿀템 4가지",
     "views": 2934,
     "date": "20260803",
     "comments": 3
+   },
+   {
+    "id": "vJ5RhS6zojw",
+    "title": "[코스트코 공세점] 안 사면 진짜 손해! 10/29부터 주말까지 꼭 사야 할 알짜배기 모음",
+    "views": 2738,
+    "date": "20261030",
+    "comments": 0
    },
    {
     "id": "6LhD4Jzlcc0",
@@ -2373,6 +2681,13 @@
     "title": "[미리보는 코스트코]다음 주 코스트코 뭐가 할인될까? ｜11월 16일~차주할인정보",
     "views": 1803,
     "date": "20261114",
+    "comments": 0
+   },
+   {
+    "id": "PQDdVjv_8Tw",
+    "title": "코스트코 할인상품 미리보기｜품목별 할인가부터 3개월 할인 횟수까지 한눈에",
+    "views": 1402,
+    "date": "20261219",
     "comments": 0
    },
    {
@@ -2449,9 +2764,9 @@
   "items": [
    {
     "item": "치즈",
-    "video_mentions": 40,
-    "comment_mentions": 94,
-    "comment_likes": 380,
+    "video_mentions": 51,
+    "comment_mentions": 101,
+    "comment_likes": 397,
     "evidence": [
      {
       "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
@@ -2475,9 +2790,9 @@
    },
    {
     "item": "세제",
-    "video_mentions": 51,
-    "comment_mentions": 13,
-    "comment_likes": 27,
+    "video_mentions": 58,
+    "comment_mentions": 15,
+    "comment_likes": 38,
     "evidence": [
      {
       "title": "🌈코스트코 다시 시작된 할인! 또 시작! 오늘 지금 딱 필요하던 그 제품들 쏙쏙 골라서......추우니까 보고 가세요",
@@ -2501,8 +2816,8 @@
    },
    {
     "item": "김치",
-    "video_mentions": 26,
-    "comment_mentions": 63,
+    "video_mentions": 29,
+    "comment_mentions": 65,
     "comment_likes": 179,
     "evidence": [
      {
@@ -2527,9 +2842,9 @@
    },
    {
     "item": "버터",
-    "video_mentions": 29,
-    "comment_mentions": 33,
-    "comment_likes": 102,
+    "video_mentions": 30,
+    "comment_mentions": 38,
+    "comment_likes": 191,
     "evidence": [
      {
       "title": "코스트코 추천템 냉장고 정리 정돈, 새벽 5시 남편도시락 | LG 디오스 STEM 베이직 Fit & Max 컨버터블 드로어",
@@ -2553,9 +2868,9 @@
    },
    {
     "item": "꿀",
-    "video_mentions": 11,
-    "comment_mentions": 84,
-    "comment_likes": 107,
+    "video_mentions": 13,
+    "comment_mentions": 86,
+    "comment_likes": 110,
     "evidence": [
      {
       "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
@@ -2579,8 +2894,8 @@
    },
    {
     "item": "계란",
-    "video_mentions": 13,
-    "comment_mentions": 42,
+    "video_mentions": 14,
+    "comment_mentions": 43,
     "comment_likes": 260,
     "evidence": [
      {
@@ -2604,8 +2919,34 @@
     "last_mentioned": "20260906"
    },
    {
+    "item": "커클랜드 비타민/영양제",
+    "video_mentions": 24,
+    "comment_mentions": 13,
+    "comment_likes": 51,
+    "evidence": [
+     {
+      "title": "코스트코 추천템, 꼭 사야 할 것🔍수백 개 성분표 뒤져 찾은 무첨가 43가지",
+      "url": "https://youtu.be/7MBedt4oc1I",
+      "views": 595789,
+      "date": "20261126"
+     },
+     {
+      "title": "🐝코스트코 단골만 아는 진짜 가성비템 | 아무도 안 알려줬던 12가지",
+      "url": "https://youtu.be/ZgTIYwvN6Xc",
+      "views": 251208,
+      "date": "20260424"
+     }
+    ],
+    "usage": "영상·댓글에서 활용법 미확인",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261130"
+   },
+   {
     "item": "라면",
-    "video_mentions": 19,
+    "video_mentions": 20,
     "comment_mentions": 23,
     "comment_likes": 167,
     "evidence": [
@@ -2630,34 +2971,60 @@
     "last_mentioned": "20261117"
    },
    {
-    "item": "커클랜드 비타민/영양제",
-    "video_mentions": 22,
-    "comment_mentions": 12,
-    "comment_likes": 40,
+    "item": "피자",
+    "video_mentions": 12,
+    "comment_mentions": 36,
+    "comment_likes": 98,
     "evidence": [
      {
-      "title": "코스트코 추천템, 꼭 사야 할 것🔍수백 개 성분표 뒤져 찾은 무첨가 43가지",
-      "url": "https://youtu.be/7MBedt4oc1I",
-      "views": 595789,
-      "date": "20261126"
+      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
+      "url": "https://youtu.be/oeim8BjuLjA",
+      "views": 841356,
+      "date": "20261008"
      },
      {
-      "title": "🐝코스트코 단골만 아는 진짜 가성비템 | 아무도 안 알려줬던 12가지",
-      "url": "https://youtu.be/ZgTIYwvN6Xc",
-      "views": 251208,
-      "date": "20260424"
+      "title": "미국사람들이 두팩씩 담는 이것💥품절임박! 보이면 무조건 2팩! 재입점한 인기템까지 코스트코 가기 전 필수시청 #costco #쿡씨코스트코 #코스트코추천 #쿡씨추천 #내돈내산",
+      "url": "https://youtu.be/JS-9pAubw4Q",
+      "views": 257680,
+      "date": "20260912"
      }
     ],
-    "usage": "영상·댓글에서 활용법 미확인",
+    "usage": "도우를 냉장 숙성 후 에어프라이어로 굽는 법 소개 (영상 설명)",
     "on_sale_now": false,
     "sale_items": [],
     "origin_items": [],
     "domestic": false,
-    "last_mentioned": "20261130"
+    "last_mentioned": "20261016"
+   },
+   {
+    "item": "올리브오일",
+    "video_mentions": 15,
+    "comment_mentions": 24,
+    "comment_likes": 1001,
+    "evidence": [
+     {
+      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
+      "url": "https://youtu.be/oeim8BjuLjA",
+      "views": 841356,
+      "date": "20261008"
+     },
+     {
+      "title": "혼자 사는 10년차의 코스트코 장보기 | 찐 추천템 20가지",
+      "url": "https://youtu.be/iNEvYICLj14",
+      "views": 694909,
+      "date": "20260906"
+     }
+    ],
+    "usage": "치즈·바질 샌드위치에 곁들여 냉동 보관 (영상 설명)",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261126"
    },
    {
     "item": "새우",
-    "video_mentions": 14,
+    "video_mentions": 15,
     "comment_mentions": 23,
     "comment_likes": 91,
     "evidence": [
@@ -2682,34 +3049,34 @@
     "last_mentioned": "20261104"
    },
    {
-    "item": "피자",
-    "video_mentions": 10,
-    "comment_mentions": 34,
-    "comment_likes": 96,
+    "item": "냉동 만두",
+    "video_mentions": 14,
+    "comment_mentions": 25,
+    "comment_likes": 49,
     "evidence": [
      {
-      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
-      "url": "https://youtu.be/oeim8BjuLjA",
-      "views": 841356,
-      "date": "20261008"
+      "title": "NO소분/2인가구 최적 코스트코 추천템 2탄!",
+      "url": "https://youtu.be/-sA6S2o7FKQ",
+      "views": 131995,
+      "date": "20260503"
      },
      {
-      "title": "미국사람들이 두팩씩 담는 이것💥품절임박! 보이면 무조건 2팩! 재입점한 인기템까지 코스트코 가기 전 필수시청 #costco #쿡씨코스트코 #코스트코추천 #쿡씨추천 #내돈내산",
-      "url": "https://youtu.be/JS-9pAubw4Q",
-      "views": 257680,
-      "date": "20260912"
+      "title": "코스트코 가격 책정 잘못한 거 아니에요?!🔥 신상 양갈비부터 추천템 7종까지🐷아돼삼TV | 마트리뷰 NO.1채널",
+      "url": "https://youtu.be/IzeHMSXlXIQ",
+      "views": 130768,
+      "date": "20261016"
      }
     ],
-    "usage": "도우를 냉장 숙성 후 에어프라이어로 굽는 법 소개 (영상 설명)",
+    "usage": "영상·댓글에서 활용법 미확인",
     "on_sale_now": false,
     "sale_items": [],
     "origin_items": [],
     "domestic": false,
-    "last_mentioned": "20261016"
+    "last_mentioned": "20261106"
    },
    {
     "item": "화장지",
-    "video_mentions": 18,
+    "video_mentions": 19,
     "comment_mentions": 8,
     "comment_likes": 19,
     "evidence": [
@@ -2735,9 +3102,9 @@
    },
    {
     "item": "아보카도",
-    "video_mentions": 12,
-    "comment_mentions": 21,
-    "comment_likes": 35,
+    "video_mentions": 14,
+    "comment_mentions": 22,
+    "comment_likes": 46,
     "evidence": [
      {
       "title": "코스트코 추천템, 꼭 사야 할 것🔍수백 개 성분표 뒤져 찾은 무첨가 43가지",
@@ -2760,34 +3127,8 @@
     "last_mentioned": "20261126"
    },
    {
-    "item": "냄비/프라이팬",
-    "video_mentions": 11,
-    "comment_mentions": 24,
-    "comment_likes": 203,
-    "evidence": [
-     {
-      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
-      "url": "https://youtu.be/oeim8BjuLjA",
-      "views": 841356,
-      "date": "20261008"
-     },
-     {
-      "title": "1인 가구의 코스트코 털어 재끼기 야호-🛒✨ㅣ소분 꿀팁🍯ㅣ가성비 스테이크🥩ㅣ최애 새우🍤ㅣ바질페스토ㅣ모짜렐라치즈 추천ㅣ미니 크림치즈ㅣ미니 생치즈ㅣ무항생제 달걀🍳ㅣ우동면",
-      "url": "https://youtu.be/AI0zO-BxdT8",
-      "views": 716032,
-      "date": "20260707"
-     }
-    ],
-    "usage": "영상·댓글에서 활용법 미확인",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261008"
-   },
-   {
     "item": "그릭요거트",
-    "video_mentions": 11,
+    "video_mentions": 13,
     "comment_mentions": 22,
     "comment_likes": 203,
     "evidence": [
@@ -2812,36 +3153,10 @@
     "last_mentioned": "20261126"
    },
    {
-    "item": "냉동 만두",
-    "video_mentions": 10,
-    "comment_mentions": 23,
-    "comment_likes": 46,
-    "evidence": [
-     {
-      "title": "NO소분/2인가구 최적 코스트코 추천템 2탄!",
-      "url": "https://youtu.be/-sA6S2o7FKQ",
-      "views": 131995,
-      "date": "20260503"
-     },
-     {
-      "title": "코스트코 가격 책정 잘못한 거 아니에요?!🔥 신상 양갈비부터 추천템 7종까지🐷아돼삼TV | 마트리뷰 NO.1채널",
-      "url": "https://youtu.be/IzeHMSXlXIQ",
-      "views": 130768,
-      "date": "20261016"
-     }
-    ],
-    "usage": "영상·댓글에서 활용법 미확인",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261106"
-   },
-   {
-    "item": "올리브오일",
+    "item": "냄비/프라이팬",
     "video_mentions": 11,
-    "comment_mentions": 20,
-    "comment_likes": 95,
+    "comment_mentions": 26,
+    "comment_likes": 203,
     "evidence": [
      {
       "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
@@ -2850,22 +3165,22 @@
       "date": "20261008"
      },
      {
-      "title": "혼자 사는 10년차의 코스트코 장보기 | 찐 추천템 20가지",
-      "url": "https://youtu.be/iNEvYICLj14",
-      "views": 694909,
-      "date": "20260906"
+      "title": "1인 가구의 코스트코 털어 재끼기 야호-🛒✨ㅣ소분 꿀팁🍯ㅣ가성비 스테이크🥩ㅣ최애 새우🍤ㅣ바질페스토ㅣ모짜렐라치즈 추천ㅣ미니 크림치즈ㅣ미니 생치즈ㅣ무항생제 달걀🍳ㅣ우동면",
+      "url": "https://youtu.be/AI0zO-BxdT8",
+      "views": 716032,
+      "date": "20260707"
      }
     ],
-    "usage": "치즈·바질 샌드위치에 곁들여 냉동 보관 (영상 설명)",
+    "usage": "영상·댓글에서 활용법 미확인",
     "on_sale_now": false,
     "sale_items": [],
     "origin_items": [],
     "domestic": false,
-    "last_mentioned": "20261126"
+    "last_mentioned": "20261008"
    },
    {
     "item": "쌀",
-    "video_mentions": 8,
+    "video_mentions": 9,
     "comment_mentions": 26,
     "comment_likes": 48,
     "evidence": [
@@ -2876,9 +3191,35 @@
       "date": "20261106"
      },
      {
-      "title": "코스트코 가격 책정 잘못한 거 아니에요?!🔥 신상 양갈비부터 추천템 7종까지🐷아돼삼TV | 마트리뷰 NO.1채널",
-      "url": "https://youtu.be/IzeHMSXlXIQ",
-      "views": 130768,
+      "title": "코스트코 난리난 신상 추천템 6가지🔥 지금 먹기 딱 좋은 매생이 칼국수부터 붕어빵 그리고 화제의 일본여행 건강관리템까지! 이번 주 솔직리뷰🛒 #코스트코",
+      "url": "https://youtu.be/MJ-DTg-rXvw",
+      "views": 139176,
+      "date": "20261210"
+     }
+    ],
+    "usage": "영상·댓글에서 활용법 미확인",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261210"
+   },
+   {
+    "item": "딸기",
+    "video_mentions": 12,
+    "comment_mentions": 14,
+    "comment_likes": 42,
+    "evidence": [
+     {
+      "title": "1인 가구의 코스트코 털어 재끼기 야호-🛒✨ㅣ소분 꿀팁🍯ㅣ가성비 스테이크🥩ㅣ최애 새우🍤ㅣ바질페스토ㅣ모짜렐라치즈 추천ㅣ미니 크림치즈ㅣ미니 생치즈ㅣ무항생제 달걀🍳ㅣ우동면",
+      "url": "https://youtu.be/AI0zO-BxdT8",
+      "views": 716032,
+      "date": "20260707"
+     },
+     {
+      "title": "코스트코 고인물 찐 추천템 8",
+      "url": "https://youtu.be/2v9c1KikBPY",
+      "views": 98504,
       "date": "20261016"
      }
     ],
@@ -2887,7 +3228,7 @@
     "sale_items": [],
     "origin_items": [],
     "domestic": false,
-    "last_mentioned": "20261106"
+    "last_mentioned": "20261123"
    },
    {
     "item": "연어",
@@ -2917,7 +3258,7 @@
    },
    {
     "item": "블루베리",
-    "video_mentions": 7,
+    "video_mentions": 9,
     "comment_mentions": 20,
     "comment_likes": 164,
     "evidence": [
@@ -2928,10 +3269,10 @@
       "date": "20261126"
      },
      {
-      "title": "🛒코스트코에서 1인가구가 진짜 먹어보고 재구매하는 것들!!!",
-      "url": "https://youtu.be/9kxDzHUwcXM",
-      "views": 104955,
-      "date": "20260822"
+      "title": "코스트코 2026년 최고의 제품들 BEST 20🏆 이번년도를 들었다 놓았던 최고의 엑기스 제품들 정리해보았습니다! 코스트코 멤버들 필수시청 바이블🙌🏻",
+      "url": "https://youtu.be/ZS0_cSaSdRg",
+      "views": 129892,
+      "date": "20261217"
      }
     ],
     "usage": "영상·댓글에서 활용법 미확인",
@@ -2939,89 +3280,11 @@
     "sale_items": [],
     "origin_items": [],
     "domestic": false,
-    "last_mentioned": "20261126"
-   },
-   {
-    "item": "소불고기",
-    "video_mentions": 8,
-    "comment_mentions": 15,
-    "comment_likes": 91,
-    "evidence": [
-     {
-      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
-      "url": "https://youtu.be/oeim8BjuLjA",
-      "views": 841356,
-      "date": "20261008"
-     },
-     {
-      "title": "미국사람들이 두팩씩 담는 이것💥품절임박! 보이면 무조건 2팩! 재입점한 인기템까지 코스트코 가기 전 필수시청 #costco #쿡씨코스트코 #코스트코추천 #쿡씨추천 #내돈내산",
-      "url": "https://youtu.be/JS-9pAubw4Q",
-      "views": 257680,
-      "date": "20260912"
-     }
-    ],
-    "usage": "덮밥·파스타로 활용, 소분해 보관 (댓글)",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261115"
-   },
-   {
-    "item": "삼겹살",
-    "video_mentions": 8,
-    "comment_mentions": 15,
-    "comment_likes": 51,
-    "evidence": [
-     {
-      "title": "[코스트코 세일] 11/23(월)😎화장품 행사, 한우등심, 삼겹살, 치즈케익, 딸기, 블랙올리브빵 등!",
-      "url": "https://youtu.be/_iWnfZZXlyI",
-      "views": 84680,
-      "date": "20261123"
-     },
-     {
-      "title": "[코스트코 신상&세일] 11/5(목)🤗니트릴 장갑, 센타스타, 살치살, 삼겹살, 피타브레드, 양곰탕 등!",
-      "url": "https://youtu.be/W2i3ax1EqQ0",
-      "views": 70488,
-      "date": "20261105"
-     }
-    ],
-    "usage": "영상·댓글에서 활용법 미확인",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261123"
-   },
-   {
-    "item": "닭가슴살",
-    "video_mentions": 9,
-    "comment_mentions": 10,
-    "comment_likes": 3,
-    "evidence": [
-     {
-      "title": "혼자 사는 10년차의 코스트코 장보기 | 찐 추천템 20가지",
-      "url": "https://youtu.be/iNEvYICLj14",
-      "views": 694909,
-      "date": "20260906"
-     },
-     {
-      "title": "코스트코 이번 주 대박인데?!🔥 홍합 4kg 8,990원부터 제철 굴·신상 간식까지🐷아돼삼TV | 마트리뷰 NO.1채널",
-      "url": "https://youtu.be/asGNmSIbBlo",
-      "views": 86426,
-      "date": "20261113"
-     }
-    ],
-    "usage": "영상·댓글에서 활용법 미확인",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261113"
+    "last_mentioned": "20261217"
    },
    {
     "item": "우유",
-    "video_mentions": 8,
+    "video_mentions": 11,
     "comment_mentions": 13,
     "comment_likes": 54,
     "evidence": [
@@ -3046,36 +3309,10 @@
     "last_mentioned": "20261126"
    },
    {
-    "item": "딸기",
-    "video_mentions": 8,
-    "comment_mentions": 11,
-    "comment_likes": 40,
-    "evidence": [
-     {
-      "title": "1인 가구의 코스트코 털어 재끼기 야호-🛒✨ㅣ소분 꿀팁🍯ㅣ가성비 스테이크🥩ㅣ최애 새우🍤ㅣ바질페스토ㅣ모짜렐라치즈 추천ㅣ미니 크림치즈ㅣ미니 생치즈ㅣ무항생제 달걀🍳ㅣ우동면",
-      "url": "https://youtu.be/AI0zO-BxdT8",
-      "views": 716032,
-      "date": "20260707"
-     },
-     {
-      "title": "코스트코 고인물 찐 추천템 8",
-      "url": "https://youtu.be/2v9c1KikBPY",
-      "views": 98504,
-      "date": "20261016"
-     }
-    ],
-    "usage": "영상·댓글에서 활용법 미확인",
-    "on_sale_now": false,
-    "sale_items": [],
-    "origin_items": [],
-    "domestic": false,
-    "last_mentioned": "20261123"
-   },
-   {
     "item": "샐러드",
-    "video_mentions": 5,
-    "comment_mentions": 20,
-    "comment_likes": 30,
+    "video_mentions": 8,
+    "comment_mentions": 22,
+    "comment_likes": 31,
     "evidence": [
      {
       "title": "🐝코스트코 단골만 아는 진짜 가성비템 | 아무도 안 알려줬던 12가지",
@@ -3096,6 +3333,84 @@
     "origin_items": [],
     "domestic": false,
     "last_mentioned": "20261009"
+   },
+   {
+    "item": "초콜릿",
+    "video_mentions": 12,
+    "comment_mentions": 9,
+    "comment_likes": 21,
+    "evidence": [
+     {
+      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
+      "url": "https://youtu.be/oeim8BjuLjA",
+      "views": 841356,
+      "date": "20261008"
+     },
+     {
+      "title": "코스트코 이번 주 대박인데?!🔥 홍합 4kg 8,990원부터 제철 굴·신상 간식까지🐷아돼삼TV | 마트리뷰 NO.1채널",
+      "url": "https://youtu.be/asGNmSIbBlo",
+      "views": 86426,
+      "date": "20261113"
+     }
+    ],
+    "usage": "초콜릿 케이크는 데워 먹으면 퐁당오쇼콜라 같다는 댓글 (댓글)",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261218"
+   },
+   {
+    "item": "소불고기",
+    "video_mentions": 9,
+    "comment_mentions": 15,
+    "comment_likes": 91,
+    "evidence": [
+     {
+      "title": "❌ 조리 없이! 10만 원 정도 예산, 코스트코 장 봐서 몇 달 편해지는 소분·냉동 살림법",
+      "url": "https://youtu.be/oeim8BjuLjA",
+      "views": 841356,
+      "date": "20261008"
+     },
+     {
+      "title": "미국사람들이 두팩씩 담는 이것💥품절임박! 보이면 무조건 2팩! 재입점한 인기템까지 코스트코 가기 전 필수시청 #costco #쿡씨코스트코 #코스트코추천 #쿡씨추천 #내돈내산",
+      "url": "https://youtu.be/JS-9pAubw4Q",
+      "views": 257680,
+      "date": "20260912"
+     }
+    ],
+    "usage": "덮밥·파스타로 활용, 소분해 보관 (댓글)",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261115"
+   },
+   {
+    "item": "닭가슴살",
+    "video_mentions": 10,
+    "comment_mentions": 10,
+    "comment_likes": 3,
+    "evidence": [
+     {
+      "title": "혼자 사는 10년차의 코스트코 장보기 | 찐 추천템 20가지",
+      "url": "https://youtu.be/iNEvYICLj14",
+      "views": 694909,
+      "date": "20260906"
+     },
+     {
+      "title": "코스트코 이번 주 대박인데?!🔥 홍합 4kg 8,990원부터 제철 굴·신상 간식까지🐷아돼삼TV | 마트리뷰 NO.1채널",
+      "url": "https://youtu.be/asGNmSIbBlo",
+      "views": 86426,
+      "date": "20261113"
+     }
+    ],
+    "usage": "영상·댓글에서 활용법 미확인",
+    "on_sale_now": false,
+    "sale_items": [],
+    "origin_items": [],
+    "domestic": false,
+    "last_mentioned": "20261113"
    }
   ]
  },
@@ -9727,6 +10042,266 @@
      "샐러드",
      5,
      20
+    ]
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "top": [
+    [
+     "치즈",
+     40,
+     94
+    ],
+    [
+     "세제",
+     51,
+     13
+    ],
+    [
+     "김치",
+     26,
+     63
+    ],
+    [
+     "버터",
+     29,
+     33
+    ],
+    [
+     "꿀",
+     11,
+     84
+    ],
+    [
+     "계란",
+     13,
+     42
+    ],
+    [
+     "라면",
+     19,
+     23
+    ],
+    [
+     "커클랜드 비타민/영양제",
+     22,
+     12
+    ],
+    [
+     "새우",
+     14,
+     23
+    ],
+    [
+     "피자",
+     10,
+     34
+    ],
+    [
+     "화장지",
+     18,
+     8
+    ],
+    [
+     "아보카도",
+     12,
+     21
+    ],
+    [
+     "냄비/프라이팬",
+     11,
+     24
+    ],
+    [
+     "그릭요거트",
+     11,
+     22
+    ],
+    [
+     "냉동 만두",
+     10,
+     23
+    ],
+    [
+     "올리브오일",
+     11,
+     20
+    ],
+    [
+     "쌀",
+     8,
+     26
+    ],
+    [
+     "연어",
+     8,
+     23
+    ],
+    [
+     "블루베리",
+     7,
+     20
+    ],
+    [
+     "소불고기",
+     8,
+     15
+    ],
+    [
+     "삼겹살",
+     8,
+     15
+    ],
+    [
+     "닭가슴살",
+     9,
+     10
+    ],
+    [
+     "우유",
+     8,
+     13
+    ],
+    [
+     "딸기",
+     8,
+     11
+    ],
+    [
+     "샐러드",
+     5,
+     20
+    ]
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "top": [
+    [
+     "치즈",
+     51,
+     101
+    ],
+    [
+     "세제",
+     58,
+     15
+    ],
+    [
+     "김치",
+     29,
+     65
+    ],
+    [
+     "버터",
+     30,
+     38
+    ],
+    [
+     "꿀",
+     13,
+     86
+    ],
+    [
+     "계란",
+     14,
+     43
+    ],
+    [
+     "커클랜드 비타민/영양제",
+     24,
+     13
+    ],
+    [
+     "라면",
+     20,
+     23
+    ],
+    [
+     "피자",
+     12,
+     36
+    ],
+    [
+     "올리브오일",
+     15,
+     24
+    ],
+    [
+     "새우",
+     15,
+     23
+    ],
+    [
+     "냉동 만두",
+     14,
+     25
+    ],
+    [
+     "화장지",
+     19,
+     8
+    ],
+    [
+     "아보카도",
+     14,
+     22
+    ],
+    [
+     "그릭요거트",
+     13,
+     22
+    ],
+    [
+     "냄비/프라이팬",
+     11,
+     26
+    ],
+    [
+     "쌀",
+     9,
+     26
+    ],
+    [
+     "딸기",
+     12,
+     14
+    ],
+    [
+     "연어",
+     8,
+     23
+    ],
+    [
+     "블루베리",
+     9,
+     20
+    ],
+    [
+     "우유",
+     11,
+     13
+    ],
+    [
+     "샐러드",
+     8,
+     22
+    ],
+    [
+     "초콜릿",
+     12,
+     9
+    ],
+    [
+     "소불고기",
+     9,
+     15
+    ],
+    [
+     "닭가슴살",
+     10,
+     10
     ]
    ]
   }
